@@ -1,0 +1,99 @@
+{
+    "Users": {
+        "admin": {
+            "success": 0,
+            "failed": 5
+        },
+        "john": {
+            "success": 1,
+            "failed": 2
+        },
+        "alex": {
+            "success": 0,
+            "failed": 3
+        },
+        "root": {
+            "success": 0,
+            "failed": 5
+        },
+        "maria": {
+            "success": 2,
+            "failed": 0
+        },
+        "guest": {
+            "success": 1,
+            "failed": 2
+        }
+    },
+    "IPs": {
+        "192.168.1.10": {
+            "success": 0,
+            "failed": 5
+        },
+        "10.0.0.5": {
+            "success": 1,
+            "failed": 2
+        },
+        "172.16.0.8": {
+            "success": 0,
+            "failed": 3
+        },
+        "203.0.113.55": {
+            "success": 0,
+            "failed": 5
+        },
+        "192.168.0.44": {
+            "success": 2,
+            "failed": 0
+        },
+        "198.51.100.99": {
+            "success": 1,
+            "failed": 2
+        }
+    },
+    "Possible bruteforce": [
+        "admin",
+        "alex",
+        "root"
+    ],
+    "Suspicious users": {
+        "admin": 5,
+        "alex": 3,
+        "root": 5
+    },
+    "Suspicious IPs": {
+        "192.168.1.10": 5,
+        "172.16.0.8": 3,
+        "203.0.113.55": 5
+    },
+    "Rapid attacker": [
+        "admin",
+        "root"
+    ],
+    "Severity": {
+        "admin": {
+            "severity": "HIGH",
+            "reason": "WARNING: POSSIBLE RAPID ATTACK"
+        },
+        "john": {
+            "severity": "LOW",
+            "reason": "Failed login attempt"
+        },
+        "alex": {
+            "severity": "MEDIUM",
+            "reason": "User may have forgotten the password"
+        },
+        "root": {
+            "severity": "CRITICAL",
+            "reason": "WARNING: RAPID ATTACK"
+        },
+        "maria": {
+            "severity": "LOW",
+            "reason": "Failed login attempt"
+        },
+        "guest": {
+            "severity": "LOW",
+            "reason": "Failed login attempt"
+        }
+    }
+}
